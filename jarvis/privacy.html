@@ -11,20 +11,39 @@ h1{line-height:1.25} h2{margin-top:1.8em;font-size:1.15rem} a{color:#0b63c4}
 </head>
 <body>
 <h1>Jarvis privacy policy</h1>
-<p>Last updated: November 25, 2026</p>
+<p>Last updated: November 27, 2026</p>
 <p>Jarvis is a personal assistant app run by its developer, Joshua Luthy, on the developer's own computer, for personal use.</p>
 <h2>What Google data it accesses</h2>
-<p>Jarvis requests read-only Google Calendar access. It reads the list of calendars visible to the signed-in account, including calendars shared with that account, and their events (such as title, time, location and description).</p>
+<p>Jarvis requests these permissions from the user's own Google accounts. For the main account:</p>
+<ul>
+<li><strong>Calendar, read:</strong> the calendars visible to the account, including calendars shared with it, and their events (such as title, time, location, description and guests).</li>
+<li><strong>Calendar events, write:</strong> to add, move and cancel events and invite guests.</li>
+<li><strong>Gmail, read:</strong> to read email. This permission covers all mail in the account.</li>
+<li><strong>Gmail, compose:</strong> to create, read, edit and send drafts.</li>
+<li><strong>Contacts, read:</strong> names and email addresses.</li>
+</ul>
+<p>For a second account, Jarvis requests read access to contacts only.</p>
 <h2>How it uses the data</h2>
-<p>Only to show upcoming events and to answer the user's questions about their schedule.</p>
+<p>Only to provide the features the user asks for:</p>
+<ul>
+<li>Showing events and answering questions about the schedule.</li>
+<li>Preparing calendar changes. An event is changed only after the user confirms that change. Google may then send invitations or notices to guests.</li>
+<li>Listing and reading new email when the user asks. The assistant does not delete, archive or mark email, and does not open or send attachments (it can list their names).</li>
+<li>Drafting email, saved in Gmail Drafts. The assistant sends it only when the user presses Send or types a send command.</li>
+<li>Looking up contacts to address an email or invite someone.</li>
+</ul>
+<p>A separate daily job on the same computer reads forwarded job-alert email on a schedule to prepare a job summary and sends that summary by email. It signs in with an app password, not the permissions listed above.</p>
 <h2>How it is stored</h2>
-<p>The Google sign-in token is stored in a file on the developer's computer that only that user account is permitted to read. Saved chat history on the same computer can include calendar details that were used to answer a question. This data stays until the developer deletes it.</p>
+<p>Google sign-in tokens, chat history, copies of drafts and proposed calendar changes are stored in files on the developer's computer. Sign-in tokens are readable only by that user account. Chat history, drafts and proposals can include calendar details, email content and contact details. Information Jarvis saves to its local notes can include calendar or contact details. Jarvis does not delete these files automatically; they stay until the developer deletes them. Email drafts and calendar events are also kept in the developer's Google account.</p>
 <h2>Who it is shared with</h2>
-<p>When a question involves the calendar, the relevant event details are processed by the AI model selected in the app: a model running on the same computer, or Google's Gemini API or Anthropic's Claude API, under those providers' API terms. Google user data is not sold, is not used for advertising, and is not used by the developer to train AI models. It is not shared with anyone else, except if required by law.</p>
+<p>Calendar, email and contact details used in a chat are processed by the AI model selected in the app: a model running on the same computer, or Google's Gemini API or Anthropic's Claude API, under those providers' API terms. With the local model, this model processing stays on the computer. A chat's earlier messages, including such details, can be sent to a different model if the user switches models during that chat.</p>
+<p>Jarvis can search the web using the Brave Search API. A search query written by the AI model could include calendar or contact details from the chat. Once Jarvis has read email in a chat, it blocks web search and page fetching in that chat, as well as saving to its local notes and proposing calendar changes.</p>
+<p>When the user sends an email or confirms a calendar change, the recipients or guests receive the related information through Google.</p>
+<p>Google user data is not sold, is not used for advertising, and is not used by the developer to train AI models. It is not otherwise shared, except if required by law.</p>
 <h2>Google API Services User Data Policy</h2>
 <p>Jarvis's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Removing access</h2>
-<p>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Deleting the app's local data folder removes the stored token and chat history.</p>
+<p>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Deleting the app's local data folder removes the stored tokens, chat history, drafts and proposals kept by the app. Local notes, and drafts, sent mail and events in the Google account, are deleted separately.</p>
 <h2>Contact</h2>
 <p>Contact the developer through <a href="https://github.com/jluthy">github.com/jluthy</a>.</p>
 </body>
